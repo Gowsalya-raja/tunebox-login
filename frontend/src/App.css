@@ -1,0 +1,478 @@
+
+/* GLOBAL STYLING */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f5f6fc;
+  color: #1e293b;
+}
+
+
+/* LOGIN LAYOUT */
+
+.login-container {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+
+/* LEFT SECTION */
+
+.welcome-section {
+  background: linear-gradient(
+    145deg,
+    #151d3b,
+    #302b63
+  );
+
+  color: white;
+  padding: 55px 9%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+/* BRAND */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand h2 {
+  font-size: 23px;
+  letter-spacing: 0.5px;
+}
+
+.brand-icon {
+  width: 42px;
+  height: 42px;
+
+  background: linear-gradient(
+    135deg,
+    #8b7cf6,
+    #6251dc
+  );
+
+  border-radius: 12px;
+
+  display: grid;
+  place-items: center;
+
+  color: white;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+
+/* WELCOME CONTENT */
+
+.welcome-content {
+  max-width: 490px;
+}
+
+.welcome-tag {
+  color: #aaa3ff;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.welcome-content h1 {
+  font-size: clamp(35px, 4vw, 52px);
+  line-height: 1.2;
+  margin: 25px 0;
+}
+
+.welcome-content h1 span {
+  color: #a79bff;
+}
+
+.welcome-content p {
+  color: #c2c5d9;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+
+/* FEATURES */
+
+.features {
+  margin-top: 35px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  color: #e0e2f1;
+  font-size: 14px;
+}
+
+
+/* FOOTER */
+
+.left-footer {
+  font-size: 12px;
+  color: #9fa5c3;
+}
+
+
+/* RIGHT SECTION */
+
+.form-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+}
+
+.mobile-brand {
+  display: none;
+}
+
+
+/* FORM HEADING */
+
+.form-heading {
+  margin-bottom: 35px;
+}
+
+.form-heading h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #202544;
+}
+
+.form-heading p {
+  color: #7b8195;
+  font-size: 14px;
+}
+
+
+/* INPUT FIELDS */
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 23px;
+}
+
+.input-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333a54;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 15px;
+
+  border: 1px solid #e1e3ed;
+  border-radius: 9px;
+
+  outline: none;
+  font-size: 14px;
+  background: white;
+
+  transition: 0.2s;
+}
+
+.input-group input:focus {
+  border-color: #7667ed;
+
+  box-shadow: 0 0 0 3px
+    rgba(118, 103, 237, 0.12);
+}
+
+.input-group input::placeholder {
+  color: #a8adbd;
+}
+
+
+/* LOGIN BUTTON */
+
+.login-button {
+  width: 100%;
+
+  border: none;
+
+  background: linear-gradient(
+    110deg,
+    #7667ed,
+    #5748d4
+  );
+
+  color: white;
+  padding: 16px;
+
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  margin-top: 10px;
+
+  transition: 0.2s;
+}
+
+.login-button:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 18px
+    rgba(87, 72, 212, 0.25);
+}
+
+.login-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+
+/* ERROR MESSAGE */
+
+.error-message {
+  background: #fff0f0;
+  color: #d12c3b;
+
+  padding: 12px;
+  border-radius: 8px;
+
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+
+/* DEMO ACCOUNT */
+
+.demo-info {
+  background: #f1f0ff;
+  border: 1px solid #e3e0ff;
+
+  padding: 16px;
+  border-radius: 9px;
+  margin-top: 25px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+
+  font-size: 13px;
+  color: #55517e;
+}
+
+.demo-info p {
+  font-weight: 700;
+  margin-bottom: 3px;
+  color: #49418f;
+}
+
+
+/* FORM FOOTER */
+
+.form-footer {
+  text-align: center;
+  color: #a0a4b2;
+  font-size: 12px;
+  margin-top: 30px;
+}
+
+
+/* DASHBOARD */
+
+.dashboard-container {
+  min-height: 100vh;
+  background: #f6f7fc;
+}
+
+.dashboard-nav {
+  background: white;
+  padding: 20px 7%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  box-shadow: 0 2px 12px
+    rgba(0, 0, 0, 0.04);
+}
+
+.dashboard-nav .brand h2 {
+  color: #202544;
+}
+
+.logout-button {
+  padding: 11px 24px;
+
+  background: #7667ed;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+
+
+/* DASHBOARD CONTENT */
+
+.dashboard-content {
+  max-width: 1000px;
+  margin: 80px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.dashboard-badge {
+  display: inline-block;
+
+  background: #e5f8ec;
+  color: #168548;
+
+  padding: 10px 17px;
+  border-radius: 30px;
+
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.dashboard-content > h1 {
+  margin: 25px 0 12px;
+  color: #202544;
+  font-size: 35px;
+}
+
+.dashboard-content > p {
+  color: #7b8195;
+}
+
+
+/* DASHBOARD CARD */
+
+.dashboard-card {
+  max-width: 550px;
+  margin: 40px auto;
+
+  padding: 40px;
+  border-radius: 18px;
+
+  background: white;
+
+  box-shadow: 0 8px 30px
+    rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.dashboard-card h2 {
+  margin-bottom: 12px;
+  color: #302b63;
+}
+
+.dashboard-card p {
+  color: #7b8195;
+  line-height: 1.7;
+}
+
+
+/* DASHBOARD STATISTICS */
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.stat-card h3 {
+  color: #7667ed;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.stat-card p {
+  color: #7b8195;
+  font-size: 13px;
+}
+
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 850px) {
+
+  .login-container {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-section {
+    display: none;
+  }
+
+  .mobile-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 40px;
+  }
+
+  .mobile-brand h2 {
+    color: #202544;
+  }
+
+  .form-section {
+    min-height: 100vh;
+    padding: 30px 22px;
+  }
+
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+  .form-heading h1 {
+    font-size: 27px;
+  }
+
+  .dashboard-content {
+    margin: 40px auto;
+  }
+
+  .dashboard-content > h1 {
+    font-size: 26px;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-card {
+    padding: 25px;
+  }
+
+}
